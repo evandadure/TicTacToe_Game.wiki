@@ -29,5 +29,14 @@ This Player class has 2 constructors (with or whitout parameters), the 2 attribu
 
 This Score class has 2 constructors (with or whitout parameters), the attribute scoreValue (int) and its getters/setters.
  
+## # Users
+
+As it's a really easy game to understand, this application is for everybody. I used many colors to make it more attractive, as it is a game.
+
+## # Screenshots of the game
+
+![](https://image.noelshack.com/fichiers/2017/49/3/1512590370-screenshotmenutictactoe.png)
+This is
+
 
 
