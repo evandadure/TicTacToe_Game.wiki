@@ -36,7 +36,11 @@ As it's a really easy game to understand, this application is for everybody. I u
 ## # Screenshots of the game
 
 ![](https://image.noelshack.com/fichiers/2017/49/3/1512590370-screenshotmenutictactoe.png)
-This is
+This is the main menu where you can create names and start the game.
+
+![](https://image.noelshack.com/fichiers/2017/49/3/1512590603-screenshotgametictactoe.png)
+This is the basic game view, with scores, names, and the cells with their colors.
+
 
 
 
